@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="styles.css" rel="stylesheet">
+
+    <title>Arsam | Home</title>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ARSAM</a>
+
+            <div class="navbar-nav">
+                <a class="nav-link active" href="index.html">Home</a>
+                <a class="nav-link" href="cars.html">Cars</a>
+                <a class="nav-link" href="programming.html">Programming</a>
+                <a class="nav-link" href="about.html">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container hero">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+
+            <h1>Hi, I'm <span>Arsam.</span></h1>
+
+            <p class="intro">
+                I'm a student interested in programming, technology,
+                cars, and engineering.
+            </p>
+
+            <button id="welcomeButton" class="btn btn-primary">
+                Say hello
+            </button>
+        </div>
+    </main>
+
+    <section class="container cards-section">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <article class="info-card">
+                    <h2>Cars</h2>
+                    <p>
+                        A place for my interest in cars, modifications,
+                        and automotive technology.
+                    </p>
+                    <a href="cars.html">Explore →</a>
+                </article>
+            </div>
+
+            <div class="col-md-4">
+                <article class="info-card">
+                    <h2>Programming</h2>
+                    <p>
+                        My journey through programming and computer science.
+                    </p>
+                    <a href="programming.html">Explore →</a>
+                </article>
+            </div>
+
+            <div class="col-md-4">
+                <article class="info-card">
+                    <h2>About</h2>
+                    <p>
+                        A little more about me and the things I enjoy.
+                    </p>
+                    <a href="about.html">Explore →</a>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Made for CS50x</p>
+    </footer>
+
+    <script>
+        document.querySelector("#welcomeButton").addEventListener("click", function () {
+            alert("Welcome to my homepage!");
+        });
+    </script>
+
+</body>
+</html>
